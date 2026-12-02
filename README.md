@@ -1,12 +1,10 @@
-<p align="center"><img src="banner.svg" alt="azmore: firmware for small synths" width="900"></p>
-
-<p align="center"><b>AzmorE</b> (Anıl Öner)</p>
+<p align="center"><img src="banner.svg" alt="Anıl Öner: firmware for small synths" width="900"></p>
 
 ```console
 $ whoami
-azmore
-$ cat /etc/passwd | grep azmore
-azmore:x:1337:37:████████ ████ ████:/home/azmore:/bin/synth
+anil
+$ cat /etc/passwd | grep anil
+anil:x:1337:37:Anıl Öner:/home/anil:/bin/synth
 $ echo $INTERESTS
 bWFrZXIgLyBjcmVhdGl2ZSAvIGRqICsgdmo=
 $ ls ~/firmware
