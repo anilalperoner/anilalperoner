@@ -34,4 +34,8 @@ The Amen-break chopper, ported to the M-VAVE SMK-37 Pro keyboard.
 </tr>
 </table>
 
-<sub>// transmission ends. the echo keeps going.</sub>
+```console
+$ open https://aniloner.com
+```
+
+<sub>// more at <a href="https://aniloner.com">aniloner.com</a>. transmission ends. the echo keeps going.</sub>
