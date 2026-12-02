@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="the terminal at aniloner.com">
+<defs>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity="0.35"/></pattern>
+<radialGradient id="glow" cx="50%" cy="50%" r="70%"><stop offset="0" stop-color="#39FF14" stop-opacity="0.08"/><stop offset="1" stop-color="#39FF14" stop-opacity="0"/></radialGradient>
+<clipPath id="c0"><rect x="24" y="42" height="22" width="0"><animate attributeName="width" values="0;0;361;361;0" keyTimes="0;0.000;0.013;0.97;1" dur="12.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c1"><rect x="24" y="68" height="22" width="0"><animate attributeName="width" values="0;0;228;228;0" keyTimes="0;0.083;0.167;0.97;1" dur="12.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c2"><rect x="24" y="94" height="22" width="0"><animate attributeName="width" values="0;0;453;453;0" keyTimes="0;0.200;0.212;0.97;1" dur="12.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c3"><rect x="24" y="120" height="22" width="0"><animate attributeName="width" values="0;0;218;218;0" keyTimes="0;0.267;0.350;0.97;1" dur="12.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c4"><rect x="24" y="146" height="22" width="0"><animate attributeName="width" values="0;0;575;575;0" keyTimes="0;0.367;0.379;0.97;1" dur="12.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c5"><rect x="24" y="172" height="22" width="0"><animate attributeName="width" values="0;0;320;320;0" keyTimes="0;0.433;0.517;0.97;1" dur="12.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c6"><rect x="24" y="198" height="22" width="0"><animate attributeName="width" values="0;0;402;402;0" keyTimes="0;0.550;0.562;0.97;1" dur="12.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c7"><rect x="24" y="224" height="22" width="0"><animate attributeName="width" values="0;0;361;361;0" keyTimes="0;0.617;0.700;0.97;1" dur="12.0s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<style>.m{font-family:"DejaVu Sans Mono",Menlo,Consolas,monospace;font-size:17px}
+.cur{animation:b 1s steps(1) infinite} @keyframes b{50%{opacity:0}}
+.flick{animation:f 6s infinite} @keyframes f{0%,96%,100%{opacity:1}97%{opacity:.55}98%{opacity:1}99%{opacity:.7}}</style>
+<rect width="900" height="300" rx="14" fill="#050805"/>
+<g class="flick">
+<rect x="10" y="10" width="880" height="22" rx="4" fill="#0b140b"/>
+<circle cx="26" cy="21" r="5" fill="#ff2bd6"/><circle cx="42" cy="21" r="5" fill="#1f7a10"/><circle cx="58" cy="21" r="5" fill="#39FF14"/>
+<text x="450.0" y="26" text-anchor="middle" class="m" style="font-size:13px" fill="#1f7a10">guest@aniloner.com</text>
+<text x="28" y="58" class="m" xml:space="preserve" fill="#1f7a10" clip-path="url(#c0)">aniloner.com // booting the terminal ...</text><text x="28" y="84" class="m" xml:space="preserve" fill="#39FF14" clip-path="url(#c1)">guest@aniloner:~$ help</text><text x="28" y="110" class="m" xml:space="preserve" fill="#1f7a10" clip-path="url(#c2)">  ls  now  make  stage  ads  games  cv  uses</text><text x="28" y="136" class="m" xml:space="preserve" fill="#39FF14" clip-path="url(#c3)">guest@aniloner:~$ now</text><text x="28" y="162" class="m" xml:space="preserve" fill="#1f7a10" clip-path="url(#c4)">  &gt; ██████ ████████ ███ [ENCRYPTED: decrypt on the site]</text><text x="28" y="188" class="m" xml:space="preserve" fill="#39FF14" clip-path="url(#c5)">guest@aniloner:~$ ls ~/firmware</text><text x="28" y="214" class="m" xml:space="preserve" fill="#1f7a10" clip-path="url(#c6)">  yanki-smk37-pro/   choppah-smk37-pro/</text><text x="28" y="240" class="m" xml:space="preserve" fill="#39FF14" clip-path="url(#c7)">guest@aniloner:~$ boot aniloner.com</text>
+<rect x="389" y="225" width="10" height="19" fill="#39FF14" class="cur"/>
+<text x="872" y="278" text-anchor="end" class="m" style="font-size:14px" fill="#ff2bd6">[ click to boot ▶ ]</text>
+</g>
+<rect width="900" height="300" rx="14" fill="url(#glow)"/>
+<rect width="900" height="300" rx="14" fill="url(#scan)"/>
+</svg>
