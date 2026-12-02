@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-label="azmore">
+<style>
+.t{font-family:"DejaVu Sans Mono",Menlo,Consolas,monospace;fill:#1b2a1c}
+.big{font-size:64px;font-weight:700;letter-spacing:6px}
+.s{font-size:15px} .d{fill:#5d7052}
+.cur{animation:b 1s steps(1) infinite} @keyframes b{50%{opacity:0}}
+.w{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 3.2s linear infinite}
+@keyframes draw{to{stroke-dashoffset:0}}
+.l{opacity:0;animation:in 9s infinite}
+.l2{animation-delay:1.2s} .l3{animation-delay:2.4s} .l4{animation-delay:3.6s}
+@keyframes in{0%{opacity:0}6%{opacity:1}85%{opacity:1}100%{opacity:0}}
+</style>
+<rect width="900" height="230" rx="14" fill="#0e1710"/>
+<rect x="14" y="14" width="872" height="202" rx="6" fill="#a7b88a"/>
+<rect x="14" y="14" width="872" height="34" rx="6" fill="#1b2a1c"/>
+<text x="30" y="37" class="t s" style="fill:#a7b88a">RACK 37 // NODE azmore // STATUS: TRANSMITTING</text>
+<text x="40" y="118" class="t big">AZMORE</text>
+<text x="44" y="152" class="t s">&gt; firmware for small synths<tspan class="cur">_</tspan></text>
+<text x="44" y="176" class="t s d l">&gt; uid 0x617a6d6f7265</text>
+<text x="44" y="196" class="t s d l l2">&gt; name ████████ ████</text>
+<text x="370" y="176" class="t s d l l3">&gt; loc [REDACTED]</text>
+<text x="370" y="196" class="t s d l l4">&gt; echo answered off key</text>
+<rect x="630" y="62" width="240" height="140" fill="none" stroke="#1b2a1c" stroke-width="2"/>
+<line x1="630" y1="132" x2="870" y2="132" stroke="#5d7052" stroke-width="1" stroke-dasharray="3 4"/>
+<polyline points="640,110.0 643,113.1 646,116.9 649,120.3 652,122.5 655,122.6 658,120.2 661,115.4 664,109.0 667,101.9 670,95.6 673,91.2 676,89.7 679,91.6 682,96.6 685,104.0 688,112.5 691,120.6 694,127.0 697,130.4 700,130.5 703,127.3 706,121.5 709,114.2 712,106.8 715,100.5 718,96.3 721,94.8 724,95.8 727,99.0 730,103.4 733,108.2 736,112.3 739,115.2 742,116.5 745,116.3 748,115.0 751,113.7 754,112.8 757,110.7 760,107.8 763,104.5 766,101.5 769,99.7 772,99.5 775,101.1 778,104.6 781,109.4 784,114.6 787,119.4 790,122.8 793,124.3 796,123.4 799,120.3 802,115.5 805,109.9 808,104.4 811,100.0 814,97.4 817,96.9 820,98.6 823,101.9 826,106.2 829,110.7 832,114.6 835,117.2 838,118.3 841,117.9 844,116.3 847,114.0 850,111.5 853,109.4 856,108.0 859,107.5" fill="none" stroke="#1b2a1c" stroke-width="2" class="w"/>
+</svg>

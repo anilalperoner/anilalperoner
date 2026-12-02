@@ -1,12 +1,37 @@
-### Anıl Alper Öner
+<p align="center"><img src="banner.svg" alt="azmore: firmware for small synths" width="900"></p>
 
-Firmware for small synths.
+```console
+$ whoami
+azmore
+$ cat /etc/passwd | grep azmore
+azmore:x:1337:37:████████ ████ ████:/home/azmore:/bin/synth
+$ echo $INTERESTS
+bWFrZXIgLyBjcmVhdGl2ZSAvIGRqICsgdmo=
+$ ls ~/firmware
+yanki-smk37-pro/   choppah-smk37-pro/
+```
 
-**Synth firmware for the M-VAVE SMK-37 Pro**
+## ~/firmware
 
-- [**YANKI**](https://github.com/anilalperoner/yanki-smk37-pro): an original mono synth with a dirty space delay that
-  runs away, 16 machine effects, a BPM, a MIDI clock and a key. A Nokia LCD in a server rack.
-- [**CHOPPAH SMK-37 Pro**](https://github.com/anilalperoner/choppah-smk37-pro): the Amen-break chopper, ported to the
-  keyboard.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/anilalperoner/yanki-smk37-pro"><img src="https://raw.githubusercontent.com/anilalperoner/yanki-smk37-pro/main/docs/img/bank-a.png" width="100%" alt="YANKI on the SMK-37"></a>
+<h3><a href="https://github.com/anilalperoner/yanki-smk37-pro">YANKI</a></h3>
+An original mono synth for the M-VAVE SMK-37 Pro: a dirty space delay that runs away, 16 machine effects
+(ground hum, brownouts, packet loss, a vocoder ghost, a mimic), locked to a BPM, a MIDI clock and a key.
+A Nokia LCD in a server rack.<br><br>
+▶ <a href="https://github.com/anilalperoner/yanki-smk37-pro/blob/main/docs/audio/space-delay.mp3">space delay</a> ·
+<a href="https://github.com/anilalperoner/yanki-smk37-pro/blob/main/docs/audio/all-effects.mp3">the machine</a> ·
+<a href="https://github.com/anilalperoner/yanki-smk37-pro/blob/main/docs/audio/vocoder-ghost.mp3">the ghost</a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/anilalperoner/choppah-smk37-pro">CHOPPAH SMK-37 Pro</a></h3>
+The Amen-break chopper, ported to the M-VAVE SMK-37 Pro keyboard.
+<br><br>
+<code>beta</code> · open source · built on <a href="https://github.com/charlesvestal/fm1-base">fm1-base</a>
+</td>
+</tr>
+</table>
 
-Open source, built on [fm1-base](https://github.com/charlesvestal/fm1-base).
+<sub>// transmission ends. the echo keeps going.</sub>
