@@ -1,5 +1,7 @@
 <p align="center"><img src="banner.svg" alt="azmore: firmware for small synths" width="900"></p>
 
+<p align="center"><b>AzmorE</b> (Anıl Öner)</p>
+
 ```console
 $ whoami
 azmore
