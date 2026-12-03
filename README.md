@@ -15,7 +15,7 @@ yanki-smk37-pro/   choppah-smk37-pro/   hello-smk37/
 smk37-first-backup/   smk37-switch/   smk37-dsp-lab/   smk37-midi-map/   fl-studio-smk37/
 
 /home/anil/docs:
-smk37-porting-guide/   awesome-smk37/
+smk37-porting-guide/   awesome-smk37/   smk37-faq/
 ```
 
 ## ~/firmware
@@ -63,6 +63,7 @@ The Amen-break chopper, ported to the M-VAVE SMK-37 Pro keyboard.
 |---|---|
 | [**smk37-porting-guide**](https://github.com/anilalperoner/smk37-porting-guide) | bringing an fm1-base firmware to the SMK-37, step by step: the board layer, the flash rules, the tests (EN / TR) |
 | [**awesome-smk37**](https://github.com/anilalperoner/awesome-smk37) | every SMK-37 firmware, tool and document, grouped by what it does |
+| [**smk37-faq**](https://github.com/anilalperoner/smk37-faq) | questions, answers and fixes for the stock keyboard: USB, Bluetooth, DAWs, the synth, updates; every answer with its source (EN / TR) |
 
 ```console
 $ gh search prs --author anilalperoner
